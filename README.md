@@ -10,8 +10,6 @@ There are two of us (Fernando and João), so we're doing Members A and B. If we 
 - **João (Member B)** – the admin side: viewing, adding/editing and cancelling events (Tasks 4–6).
 - **Maybe, if there's time** – registration, login and analytics (Tasks 7–9).
 
-Our day-by-day schedule is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md).
-
 ## What it does
 
 **As a student you can:**
@@ -82,6 +80,6 @@ A few choices we made around it:
 
 - `main` – the stable version we hand in.
 - `uat` – where we merge and test things together.
-- `feature/member-a-student` and `feature/member-b-admin` – our own working branches.
+- `feature/member-a-student`(FERNANDO) and `feature/member-b-admin`(JOAO) – our own working branches.
 
 We commit little and often, and merge into `uat` once the other person has had a look.
