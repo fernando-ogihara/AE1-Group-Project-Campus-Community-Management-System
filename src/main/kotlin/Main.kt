@@ -1,0 +1,28 @@
+import ui.AdminMenu
+import ui.StudentMenu
+
+fun main() {
+    var running = true
+
+    while (running) {
+        println()
+        println("=== Campus Community System ===")
+        println("1. Student")
+        println("2. Administrator")
+        println("0. Exit")
+        print("Pick one: ")
+
+        val input = readLine()
+
+        if (input == "1") {
+            StudentMenu().show()
+        } else if (input == "2") {
+            AdminMenu().show()
+        } else if (input == "0") {
+            println("Bye!")
+            running = false
+        } else {
+            println("Thats not an option, try again")
+        }
+    }
+}
