@@ -45,13 +45,26 @@ The menus only deal with printing and reading input. The rules (capacity, duplic
 
 ## Running it
 
-You need JDK 17+ and Kotlin (or just IntelliJ IDEA). Then:
+You need JDK 17+ and Kotlin (or just IntelliJ IDEA). Easiest way is to open the project in IntelliJ and run `Main.kt`.
 
+From the terminal there are a few options:
+
+**With Gradle** (Windows and Mac)
 ```
-./gradlew run
+gradle run      # compile and run
+gradle test     # run the tests
+gradle build    # compile + test + make the jar
 ```
 
-or open the project in IntelliJ and run `Main.kt`.
+**Without Gradle, just kotlinc** (Windows and Mac)
+```
+mkdir out
+kotlinc src/main/kotlin -include-runtime -d out/app.jar
+java -jar out/app.jar
+```
+Use `mkdir -p out` on Mac so it doesnt complain if the folder is already there.
+
+**Windows shortcut:** double click `run.bat` (or type `.\run.bat`) and it does the compile + run for you. It only works on Windows, Mac users should use the commands above.
 
 ## Starting data
 
