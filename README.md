@@ -10,8 +10,6 @@ There are two of us (Fernando and João), so we're doing Members A and B. If we 
 - **João (Member B)** – the admin side: viewing, adding/editing and cancelling events (Tasks 4–6).
 - **Maybe, if there's time** – registration, login and analytics (Tasks 7–9).
 
-Our day-by-day schedule is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md).
-
 ## What it does
 
 **As a student you can:**
