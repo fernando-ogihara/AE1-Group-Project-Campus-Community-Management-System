@@ -46,7 +46,7 @@ class StudentMenu {
             println("2. Make a reservation")
             println("3. My reservations")
             println("0. Back")
-            print("Pick one: ")
+            print("Please select an option: ")
 
             val input = readlnOrNull()
 
@@ -59,7 +59,7 @@ class StudentMenu {
             } else if (input == "3") {
                 println("Not done yet...")
             } else {
-                println("Invalid option. Pleasetry again")
+                println("Invalid option. Please try again")
             }
         }
     }
