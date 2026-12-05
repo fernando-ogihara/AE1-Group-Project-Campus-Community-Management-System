@@ -1,3 +1,5 @@
+.gitignore-example
+
 # Compiled class file
 *.class
 
@@ -32,3 +34,5 @@ out/
 .idea/
 *.iml
 .kotlin/
+
+bin
