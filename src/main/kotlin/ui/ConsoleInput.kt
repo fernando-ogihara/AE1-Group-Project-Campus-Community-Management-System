@@ -8,7 +8,7 @@ import java.util.Locale
 fun readText(message: String): String {
     while (true) {
         print(message)
-        val input = readLine()
+        val input = readlnOrNull()
         if (input != null && input.trim() != "") {
             return input.trim()
         }
@@ -19,7 +19,7 @@ fun readText(message: String): String {
 fun readNumber(message: String): Int {
     while (true) {
         print(message)
-        val input = readLine()
+        val input = readlnOrNull()
         try {
             val number = input!!.trim().toInt()
             if (number > 0) {
@@ -35,7 +35,7 @@ fun readNumber(message: String): Int {
 fun readDate(message: String): LocalDate {
     while (true) {
         print(message)
-        val input = readLine()
+        val input = readlnOrNull()
         val result = parseDate(input)
         if (result != null) {
             return result
@@ -47,7 +47,7 @@ fun readDate(message: String): LocalDate {
 fun readTime(message: String): LocalTime {
     while (true) {
         print(message)
-        val input = readLine()
+        val input = readlnOrNull()
         val result = parseTime(input)
         if (result != null) {
             return result
@@ -60,7 +60,7 @@ fun readTime(message: String): LocalTime {
 
 fun readOptionalText(message: String): String? {
     print(message)
-    val input = readLine()
+    val input = readlnOrNull()
     if (input == null || input.trim() == "") {
         return null
     }
@@ -70,7 +70,7 @@ fun readOptionalText(message: String): String? {
 fun readOptionalNumber(message: String): Int? {
     while (true) {
         print(message)
-        val input = readLine()
+        val input = readlnOrNull()
         if (input == null || input.trim() == "") {
             return null
         }
@@ -89,7 +89,7 @@ fun readOptionalNumber(message: String): Int? {
 fun readOptionalDate(message: String): LocalDate? {
     while (true) {
         print(message)
-        val input = readLine()
+        val input = readlnOrNull()
         if (input == null || input.trim() == "") {
             return null
         }
@@ -104,7 +104,7 @@ fun readOptionalDate(message: String): LocalDate? {
 fun readOptionalTime(message: String): LocalTime? {
     while (true) {
         print(message)
-        val input = readLine()
+        val input = readlnOrNull()
         if (input == null || input.trim() == "") {
             return null
         }
