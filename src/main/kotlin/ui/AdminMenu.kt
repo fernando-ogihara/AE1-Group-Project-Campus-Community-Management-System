@@ -4,7 +4,7 @@ package ui
 class AdminMenu {
     fun show() {
         println()
-        println("--- Admin Menu ---")
+        println("##### Admin Menu #####")
         println("Not done yet...")
     }
 }
