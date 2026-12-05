@@ -12,7 +12,7 @@ fun main() {
         println("0. Exit")
         print("Pick one: ")
 
-        val input = readLine()
+        val input = readlnOrNull()
 
         if (input == "1") {
             StudentMenu().show()
