@@ -8,5 +8,5 @@ import model.Student
 object CampusData {
     val students: MutableList<Student> = getSeedStudents()
     val reservations: MutableList<Reservation> = getSeedReservations()
-    val events: MutableList<Event> = mutableListOf()
+    val events: MutableList<Event> = getSeedEvents()
 }
