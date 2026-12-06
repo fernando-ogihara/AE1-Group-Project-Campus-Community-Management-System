@@ -83,3 +83,7 @@ A few choices we made around it:
 - `feature/member-a-student`(FERNANDO) and `feature/member-b-admin`(JOAO) – our own working branches.
 
 We commit little and often, and merge into `uat` once the other person has had a look.
+
+## Git Collaboration
+
+Member B - Pull Request practice.
